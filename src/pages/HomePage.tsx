@@ -98,11 +98,11 @@ export default function HomePage() {
               imageAlt: "Woman stands and reviews documents"
             },
             {
-              tag: "Inventory Control",
+              tag: "Quality Control",
               icon: "package-check",
-              title: "Chemical and equipment stock",
-              description: "Track chemical and equipment stock across warehouse storage and team vehicles.",
-              note: "Cut stock waste by 25% quickly",
+              title: "Replace your CompanyCam with Unlimited photos and checklists",
+              description: "We have built in photos and checklists to make sure cleaning crews follow instructions",
+              note: "Eliminate call backs",
               imageSrc: "https://img.b2bpic.net/free-photo/young-man-with-book_23-2147678939.jpg",
               imageAlt: "Young man with book"
             },
