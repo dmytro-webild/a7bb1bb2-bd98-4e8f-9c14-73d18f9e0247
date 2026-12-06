@@ -32,11 +32,6 @@ export default function HomePage() {
             text: "Explore platform",
             href: "#laptop-demo"
           }}
-          kpis={[
-            { label: "Scheduling efficiency", value: "+50%", delta: "Faster" },
-            { label: "On-time completion", value: "99.4%", delta: "Live", trend: [65, 75, 80, 88, 94, 99] },
-            { label: "Active job sites", value: "1,240+", delta: "Managed" }
-          ]}
           introDelay={1.2}
         />
       </div>
