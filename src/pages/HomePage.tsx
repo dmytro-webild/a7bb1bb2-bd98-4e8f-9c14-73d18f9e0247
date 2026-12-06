@@ -133,7 +133,7 @@ export default function HomePage() {
               date: "2026",
               description: "Route planning and automated shift distribution.",
               href: "#statement-dark-panel-board-1",
-              imageSrc: "https://img.b2bpic.net/free-photo/military-officer-using-tablet-device-deploy-electronic-warfare-tools-disrupt-enemy_482257-134625.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3N76dXimA7y7FvcDYn3K6WeVKeJ/tmp/fleet-management-on-a-map-on-a-screen-1796592821423-0003f3a6.jpg",
               imageAlt: "Military officer using tablet device to deploy electronic warfare tools to disrupt enemy"
             },
             {
