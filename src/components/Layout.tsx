@@ -7,7 +7,8 @@ export default function Layout() {
     <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground" data-button="chip" data-card="tray" data-pattern="none">
       <header data-webild-section="Header">
         <NavbarFloatingPill
-          brand="CleanFlow"
+          brand="AllSync Cleaning"
+          logoSrc="https://storage.googleapis.com/webild/users/user_3N76dXimA7y7FvcDYn3K6WeVKeJ/uploaded-1796587138473-c42e1440.png"
           navItems={[
             {
               name: "About",
@@ -42,8 +43,9 @@ export default function Layout() {
       </main>
       <footer data-webild-section="Footer" data-section="footer">
         <FooterTrayWordmark
-          brand="CleanFlow"
-          wordmark="CleanFlow."
+          brand="AllSync Cleaning"
+          logoSrc="https://storage.googleapis.com/webild/users/user_3N76dXimA7y7FvcDYn3K6WeVKeJ/uploaded-1796587138473-c42e1440.png"
+          wordmark="AllSync Cleaning."
           columns={[
             {
               title: "Platform",
@@ -70,7 +72,7 @@ export default function Layout() {
               title: "Company",
               links: [
                 {
-                  text: "About CleanFlow",
+                  text: "About AllSync Cleaning",
                   href: "#about"
                 },
                 {
@@ -104,8 +106,8 @@ export default function Layout() {
               title: "Contact",
               links: [
                 {
-                  text: "hello@cleanflow.app",
-                  href: "mailto:hello@cleanflow.app"
+                  text: "",
+                  href: ""
                 },
                 {
                   text: "100 Tech Fleet Way, Austin, TX",
@@ -118,7 +120,7 @@ export default function Layout() {
               ]
             }
           ]}
-          copyright="© 2026 CleanFlow. All rights reserved."
+          copyright="© 2026 AllSync Cleaning. All rights reserved."
           topText="Back to top"
         />
       </footer>
