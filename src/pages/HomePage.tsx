@@ -44,7 +44,7 @@ export default function HomePage() {
             text: "Start free trial",
             href: "#product"
           }}
-          imageSrc="https://img.b2bpic.net/free-photo/close-up-accounting-sales-statistics-computer-display_482257-122982.jpg?_wi=2"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3N76dXimA7y7FvcDYn3K6WeVKeJ/uploaded-1796597803740-un1mpak2.png"
           imageAlt="accounting sales statistics on computer display"
           introDelay={0.2}
         />
