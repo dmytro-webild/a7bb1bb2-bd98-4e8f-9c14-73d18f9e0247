@@ -85,7 +85,7 @@ export default function HomePage() {
               title: "Recurring Cleaning Schedules",
               description: "Assign recurring visits and daily routes in the office, in the mobile app, or with our Ai assistant",
               note: "Reduces daily planning time by 40%",
-              imageSrc: "https://img.b2bpic.net/free-photo/manager-studying-supply-chain-contracts-provide-cargo-shipment-time_482257-91954.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3N76dXimA7y7FvcDYn3K6WeVKeJ/uploaded-1796589575603-7iah7yiv.png",
               imageAlt: "Manager studying supply chain contracts to provide cargo shipment in time"
             },
             {
@@ -94,7 +94,7 @@ export default function HomePage() {
               title: "Team dispatch and job status",
               description: "See field activity, shift check-ins, and job completions on one clear operational screen.",
               note: "Zero missed shifts across operations",
-              imageSrc: "https://img.b2bpic.net/free-photo/woman-stands-reviews-documents_482257-120351.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3N76dXimA7y7FvcDYn3K6WeVKeJ/uploaded-1796589624830-di2onq4b.png",
               imageAlt: "Woman stands and reviews documents"
             },
             {
