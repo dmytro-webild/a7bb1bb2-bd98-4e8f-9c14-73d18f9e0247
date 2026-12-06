@@ -1,4 +1,4 @@
-import LaptopScroll from "@/components/showcase/LaptopScroll";
+import HeroBoardFrame from "@/components/sections/hero/HeroBoardFrame";
 import AboutStatementIconRow from "@/components/sections/about/AboutStatementIconRow";
 import FeaturesStackingTilesMakro from "@/components/sections/features/FeaturesStackingTilesMakro";
 import GalleryTiltCards from "@/components/sections/gallery/GalleryTiltCards";
@@ -19,8 +19,8 @@ export default function HomePage() {
         label="AllSync Cleaning"
       />
 
-      <div id="home" data-webild-section="LaptopScroll" data-webild-section-id="LaptopScroll-1" data-section="home">
-        <LaptopScroll
+      <div id="home" data-webild-section="HeroBoardFrame" data-webild-section-id="HeroBoardFrame-1" data-section="home">
+        <HeroBoardFrame
           className="bg-transparent"
           tag="Cleaning Operations Platform"
           title="Software built to scale commercial cleaning operations"
@@ -32,6 +32,38 @@ export default function HomePage() {
           imageSrc="https://img.b2bpic.net/free-photo/close-up-accounting-sales-statistics-computer-display_482257-122982.jpg"
           imageAlt="accounting sales statistics on computer display"
           introDelay={1.2}
+          kpis={[
+            {
+              label: "Time saved",
+              value: "40%",
+              delta: "+12%",
+              trend: [
+                20,
+                25,
+                28,
+                32,
+                35,
+                40
+              ]
+            },
+            {
+              label: "Schedule accuracy",
+              value: "95%",
+              delta: "+5 pts"
+            },
+            {
+              label: "Cost reduction",
+              value: "25%",
+              trend: [
+                10,
+                14,
+                18,
+                20,
+                22,
+                25
+              ]
+            }
+          ]}
         />
       </div>
 
