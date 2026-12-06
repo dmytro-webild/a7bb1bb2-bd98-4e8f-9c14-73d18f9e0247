@@ -16,7 +16,7 @@ export default function HomePage() {
       />
 
       <LoaderChipFill
-        label="CleanFlow"
+        label="AllSync Cleaning"
       />
 
       <div id="home" data-webild-section="HeroBoardFrame" data-webild-section-id="HeroBoardFrame-1" data-section="home">
@@ -24,7 +24,7 @@ export default function HomePage() {
           className="bg-transparent"
           tag="Cleaning Operations Platform"
           title="Software built to scale commercial cleaning operations"
-          description="CleanFlow helps cleaning companies automate schedules, manage supplies, and coordinate field teams from one quiet, fast platform."
+          description="AllSync Cleaning helps cleaning companies automate schedules, manage supplies, and coordinate field teams from one quiet, fast platform."
           primaryButton={{
             text: "Start free trial",
             href: "#statement-dark-panel-board-1"
@@ -70,7 +70,7 @@ export default function HomePage() {
       <div id="about" data-webild-section="AboutStatementIconRow" data-webild-section-id="AboutStatementIconRow-1" data-section="about" data-tone="card">
         <AboutStatementIconRow
           className="bg-transparent"
-          title="CleanFlow eliminates spreadsheets and manual dispatching, giving cleaning managers total control over daily crew shifts and job completion."
+          title="AllSync Cleaning eliminates spreadsheets and manual dispatching, giving cleaning managers total control over daily crew shifts and job completion."
           items={[
             {
               icon: "calendar-check",
@@ -140,7 +140,7 @@ export default function HomePage() {
           title="Every workflow handled in one place"
           description="Purpose-built tools designed specifically for cleaning companies."
           linkLabel="Request demo"
-          ariaLabel="CleanFlow platform modules"
+          ariaLabel="AllSync Cleaning platform modules"
           items={[
             {
               title: "Dispatch Engine",
@@ -207,7 +207,7 @@ export default function HomePage() {
           items={[
             {
               company: "Carter Cleaning",
-              quote: "CleanFlow cut our office scheduling time in half during our first month.",
+              quote: "AllSync Cleaning cut our office scheduling time in half during our first month.",
               name: "Tyler Carter",
               role: "Owner",
               imageSrc: "https://img.b2bpic.net/free-photo/successful-senior-businessman-standing-window_1262-3120.jpg",
@@ -279,8 +279,8 @@ export default function HomePage() {
               description: "Plans start from $49/mo based on active team size and software features needed. You can scale your tier anytime as your operations expand."
             },
             {
-              title: "What support is included with CleanFlow?",
-              description: "All active accounts include email support at hello@cleanflow.app with direct help during business hours, Monday to Friday."
+              title: "What support is included with AllSync Cleaning?",
+              description: "All active accounts include email support at  with direct help during business hours, Monday to Friday."
             }
           ]}
           help={{
@@ -302,7 +302,7 @@ export default function HomePage() {
           title="Ready to streamline your cleaning operations?"
           primaryCta={{
             text: "Book a demo",
-            href: "mailto:hello@cleanflow.app"
+            href: ""
           }}
           secondaryCta={{
             text: "View platform plans",
