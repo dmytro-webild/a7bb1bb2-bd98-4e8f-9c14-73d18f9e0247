@@ -103,7 +103,7 @@ export default function HomePage() {
               title: "Replace your CompanyCam with Unlimited photos and checklists",
               description: "We have built in photos and checklists to make sure cleaning crews follow instructions",
               note: "Eliminate call backs",
-              imageSrc: "https://img.b2bpic.net/free-photo/young-man-with-book_23-2147678939.jpg",
+              imageSrc: "https://images.pexels.com/photos/4239124/pexels-photo-4239124.jpeg?auto=compress&cs=tinysrgb&h=650&w=940&id=4239124",
               imageAlt: "Young man with book"
             },
             {
