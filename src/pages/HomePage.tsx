@@ -82,8 +82,8 @@ export default function HomePage() {
             {
               tag: "Smart Dispatch",
               icon: "map-pin",
-              title: "Smart visual route scheduling",
-              description: "Assign recurring visits and daily routes with visual drag-and-drop tools for field crews.",
+              title: "Recurring Cleaning Schedules",
+              description: "Assign recurring visits and daily routes in the office, in the mobile app, or with our Ai assistant",
               note: "Reduces daily planning time by 40%",
               imageSrc: "https://img.b2bpic.net/free-photo/manager-studying-supply-chain-contracts-provide-cargo-shipment-time_482257-91954.jpg",
               imageAlt: "Manager studying supply chain contracts to provide cargo shipment in time"
