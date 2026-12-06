@@ -32,7 +32,7 @@ export default function Layout() {
             }
           ]}
           cta={{
-            text: "Book a demo",
+            text: "Start free trial ",
             href: "#statement-dark-panel-board-1"
           }}
           introDelay={1.2}
