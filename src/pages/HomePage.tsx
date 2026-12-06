@@ -99,7 +99,7 @@ export default function HomePage() {
             },
             {
               tag: "Quality Control",
-              icon: "package-check",
+              icon: "camera",
               title: "Replace your CompanyCam with Unlimited photos and checklists",
               description: "We have built in photos and checklists to make sure cleaning crews follow instructions",
               note: "Eliminate call backs",
