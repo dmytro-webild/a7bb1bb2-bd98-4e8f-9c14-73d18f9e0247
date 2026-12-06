@@ -384,7 +384,7 @@ const LaptopScroll = ({
           )}
 
           <MakroTitle
-            tag="h1"
+            tag="h2"
             text={title}
             immediate
             byLine

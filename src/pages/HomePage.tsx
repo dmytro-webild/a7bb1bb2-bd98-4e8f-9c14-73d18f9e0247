@@ -1,3 +1,4 @@
+import HeroBoardFrame from "@/components/sections/hero/HeroBoardFrame";
 import LaptopScroll from "@/components/showcase/LaptopScroll";
 import AboutStatementIconRow from "@/components/sections/about/AboutStatementIconRow";
 import FeaturesStackingTilesMakro from "@/components/sections/features/FeaturesStackingTilesMakro";
@@ -11,16 +12,14 @@ import LoaderChipFill from "@/components/loaders/LoaderChipFill";
 export default function HomePage() {
   return (
     <>
-      <ScrollToneBackdrop
-
-      />
+      <ScrollToneBackdrop />
 
       <LoaderChipFill
         label="AllSync Cleaning"
       />
 
-      <div id="home" data-webild-section="LaptopScroll" data-webild-section-id="LaptopScroll-1" data-section="home">
-        <LaptopScroll
+      <div id="home" data-webild-section="HeroBoardFrame" data-webild-section-id="HeroBoardFrame-1" data-section="home">
+        <HeroBoardFrame
           className="bg-transparent"
           tag="Cleaning Operations Platform"
           title="Software built to scale commercial cleaning operations"
@@ -29,9 +28,34 @@ export default function HomePage() {
             text: "Start free trial",
             href: "#statement-dark-panel-board-1"
           }}
+          secondaryButton={{
+            text: "Explore platform",
+            href: "#laptop-demo"
+          }}
           imageSrc="https://img.b2bpic.net/free-photo/close-up-accounting-sales-statistics-computer-display_482257-122982.jpg"
           imageAlt="accounting sales statistics on computer display"
+          kpis={[
+            { label: "Scheduling efficiency", value: "+50%", delta: "Faster" },
+            { label: "On-time completion", value: "99.4%", delta: "Live", trend: [65, 75, 80, 88, 94, 99] },
+            { label: "Active job sites", value: "1,240+", delta: "Managed" }
+          ]}
           introDelay={1.2}
+        />
+      </div>
+
+      <div id="laptop-demo" data-webild-section="LaptopScroll" data-webild-section-id="LaptopScroll-1" data-section="laptop-demo">
+        <LaptopScroll
+          className="bg-transparent"
+          tag="Interactive Platform Demo"
+          title="See AllSync Cleaning in action across your entire fleet"
+          description="Scroll to open the interactive 3D dashboard and explore live shift dispatches, inventory tracking, and site management in real time."
+          primaryButton={{
+            text: "Start free trial",
+            href: "#statement-dark-panel-board-1"
+          }}
+          imageSrc="https://img.b2bpic.net/free-photo/close-up-accounting-sales-statistics-computer-display_482257-122982.jpg"
+          imageAlt="accounting sales statistics on computer display"
+          introDelay={0.2}
         />
       </div>
 
