@@ -242,8 +242,8 @@ const LaptopScroll = ({
       const stageWidth = stage.clientWidth;
       const stageHeight = stage.clientHeight;
       const portrait = stageWidth < stageHeight;
-      const laptop = portrait ? Math.min(stageWidth * 0.75, stageHeight * 0.5) : Math.min(stageWidth * 0.5, stageHeight * (reduce ? 0.6 : 0.76));
-      const hinge = stageHeight * (reduce ? 0.74 : portrait ? 0.6 : 0.62);
+      const laptop = portrait ? Math.min(stageWidth * 0.75, stageHeight * 0.45) : Math.min(stageWidth * 0.48, stageHeight * (reduce ? 0.52 : 0.62));
+      const hinge = stageHeight * (reduce ? 0.78 : portrait ? 0.72 : 0.72);
 
       camera.aspect = stageWidth / stageHeight;
       camera.fov = THREE.MathUtils.radToDeg(2 * Math.atan(stageHeight / laptop / (2 * DISTANCE)));
@@ -374,10 +374,10 @@ const LaptopScroll = ({
       <div ref={stageRef} className="sticky top-0 h-svh w-full overflow-clip">
         <div
           ref={titleRef}
-          className="absolute inset-x-0 top-[18svh] md:top-[12svh] z-10 flex flex-col items-center text-center px-[var(--gutter)] w-[var(--container)] mx-auto motion-reduce:top-[5svh]"
+          className="absolute inset-x-0 top-[3svh] md:top-[4svh] z-10 flex flex-col items-center text-center px-[var(--gutter)] w-[var(--container)] mx-auto motion-reduce:top-[3svh]"
         >
           {tag && (
-            <div className="flex max-w-full items-center gap-[0.5rem] rounded-full bg-card px-[0.875rem] py-[0.375rem] text-card-foreground mb-[clamp(0.75rem,1.5vw,1.25rem)] shadow-sm">
+            <div className="flex max-w-full items-center gap-[0.5rem] rounded-full bg-card px-[0.875rem] py-[0.375rem] text-card-foreground mb-[clamp(0.5rem,1vw,0.75rem)] shadow-sm">
               <List aria-hidden="true" className="size-4 shrink-0 opacity-75" strokeWidth={1.5} />
               <p className="truncate text-[length:var(--text-label)] leading-[1.5]">{tag}</p>
             </div>
@@ -389,17 +389,17 @@ const LaptopScroll = ({
             immediate
             byLine
             delay={introDelay + 0.12}
-            className="max-w-[14em] text-[length:var(--text-display)] leading-[1.25] tracking-[var(--heading-tracking)] text-foreground text-balance"
+            className="max-w-[18em] text-[length:var(--text-display)] leading-[1.25] tracking-[var(--heading-tracking)] text-foreground text-balance"
           />
 
           {description && (
-            <p className="mt-[clamp(0.875rem,1.5vw,1.25rem)] max-w-[30rem] text-balance text-[length:var(--text-body-lg)] leading-[1.5] text-muted-foreground">
+            <p className="mt-[clamp(0.5rem,1vw,0.875rem)] max-w-[32rem] text-balance text-[length:var(--text-body-lg)] leading-[1.5] text-muted-foreground">
               {description}
             </p>
           )}
 
           {(primaryButton || secondaryButton) && (
-            <div className="mt-[clamp(1.25rem,2.5vw,2rem)] flex flex-wrap items-center justify-center gap-x-[1rem] gap-y-[1rem]">
+            <div className="mt-[clamp(0.875rem,1.5vw,1.25rem)] flex flex-wrap items-center justify-center gap-x-[1rem] gap-y-[1rem]">
               {primaryButton && (
                 <a href={primaryButton.href} className="btn-primary btn-lg">
                   {primaryButton.text}
