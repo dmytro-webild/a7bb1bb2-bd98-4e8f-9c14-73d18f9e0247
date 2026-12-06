@@ -24,7 +24,7 @@ export default function HomePage() {
           description="AllSync Cleaning helps cleaning companies automate schedules, manage supplies, and coordinate field teams from one quiet, fast platform."
           primaryButton={{
             text: "Start free trial",
-            href: "#laptop-demo"
+            href: "https://app.allsynccrm.com/allsync-cleaning"
           }}
           secondaryButton={{
             text: "Explore platform",
@@ -42,7 +42,7 @@ export default function HomePage() {
           description="Scroll to open the interactive 3D dashboard and explore live shift dispatches, inventory tracking, and site management in real time."
           primaryButton={{
             text: "Start free trial",
-            href: "#product"
+            href: "https://app.allsynccrm.com/allsync-cleaning"
           }}
           imageSrc="https://storage.googleapis.com/webild/users/user_3N76dXimA7y7FvcDYn3K6WeVKeJ/uploaded-1796597803740-un1mpak2.png"
           imageAlt="accounting sales statistics on computer display"
@@ -130,7 +130,7 @@ export default function HomePage() {
               tag: "Routing",
               date: "2026",
               description: "Route planning and automated shift distribution.",
-              href: "#product",
+              href: "https://app.allsynccrm.com/allsync-cleaning",
               imageSrc: "https://storage.googleapis.com/webild/users/user_3N76dXimA7y7FvcDYn3K6WeVKeJ/tmp/fleet-management-on-a-map-on-a-screen-1796592821423-0003f3a6.jpg",
               imageAlt: "Military officer using tablet device to deploy electronic warfare tools to disrupt enemy"
             },
@@ -139,7 +139,7 @@ export default function HomePage() {
               tag: "Workforce",
               date: "2026",
               description: "Attendance tracking, task checklists, photos and shift notes.",
-              href: "#product",
+              href: "https://app.allsynccrm.com/allsync-cleaning",
               imageSrc: "https://img.b2bpic.net/free-photo/close-up-businessman-writing-note-using-digital-tablet-office-desk_23-2148052594.jpg",
               imageAlt: "Close-up of businessman writing note using digital tablet on office desk"
             },
@@ -148,7 +148,7 @@ export default function HomePage() {
               tag: "Analytics",
               date: "2026",
               description: "Track labor hours, job margins, and completion rates.",
-              href: "#product",
+              href: "https://app.allsynccrm.com/allsync-cleaning",
               imageSrc: "https://img.b2bpic.net/free-photo/forecast-expert-ceo-analyzing-investment-insights-negotiations-details_482257-122706.jpg",
               imageAlt: "Forecast expert CEO analyzing investment insights and negotiations details"
             },
@@ -157,7 +157,7 @@ export default function HomePage() {
               tag: "Access",
               date: "2026",
               description: "Store site details, door codes, and customer requests.",
-              href: "#product",
+              href: "https://app.allsynccrm.com/allsync-cleaning",
               imageSrc: "https://img.b2bpic.net/free-photo/front-view-man-holding-tablet-with-mock-up_23-2148308937.jpg",
               imageAlt: "Front view man holding a tablet with mock-up"
             },
@@ -166,7 +166,7 @@ export default function HomePage() {
               tag: "Communication",
               date: "2026",
               description: "Direct communication between dispatch and site staff.",
-              href: "#product",
+              href: "https://app.allsynccrm.com/allsync-cleaning",
               imageSrc: "https://storage.googleapis.com/webild/users/user_3N76dXimA7y7FvcDYn3K6WeVKeJ/tmp/team-chat-on-mobile-phone-1796593079180-f8db6e22.jpg",
               imageAlt: "Business people using monitor to do financial presentation at conference with coworkers. Men sharing data analysis and marketing strategy with group of colleagues at briefing meeting."
             },
@@ -175,7 +175,7 @@ export default function HomePage() {
               tag: "Inventory",
               date: "2026",
               description: "Automated warnings when cleaning supplies run low.",
-              href: "#product",
+              href: "https://app.allsynccrm.com/allsync-cleaning",
               imageSrc: "https://img.b2bpic.net/free-photo/young-female-courier-with-pencil-showing-clipboard-high-quality-photo_114579-52802.jpg",
               imageAlt: "Young female courier with pencil showing clipboard. High quality photo"
             }
