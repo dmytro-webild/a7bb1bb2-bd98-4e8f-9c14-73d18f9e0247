@@ -32,8 +32,6 @@ export default function HomePage() {
             text: "Explore platform",
             href: "#laptop-demo"
           }}
-          imageSrc="https://img.b2bpic.net/free-photo/close-up-accounting-sales-statistics-computer-display_482257-122982.jpg?_wi=1"
-          imageAlt="accounting sales statistics on computer display"
           kpis={[
             { label: "Scheduling efficiency", value: "+50%", delta: "Faster" },
             { label: "On-time completion", value: "99.4%", delta: "Live", trend: [65, 75, 80, 88, 94, 99] },

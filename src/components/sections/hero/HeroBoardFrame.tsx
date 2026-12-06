@@ -18,7 +18,7 @@ type HeroBoardFrameProps = {
   description?: string;
   primaryButton?: Button;
   secondaryButton?: Button;
-  imageSrc: string;
+  imageSrc?: string;
   imageAlt?: string;
   kpis?: Kpi[];
   introDelay?: number;
@@ -139,35 +139,56 @@ const HeroBoardFrame = ({
         )}
       </div>
 
-      <div className="relative mx-auto mt-[clamp(3rem,6vw,5.5rem)] w-[var(--container)]">
-        <motion.div
-          data-hero-board
-          initial={reduce ? false : { opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ duration: 0.01, delay: introDelay + BOARD_AT }}
-          className="rounded-[var(--radius-card)] bg-card p-[clamp(0.375rem,1vw,0.75rem)]"
-        >
+      {imageSrc ? (
+        <div className="relative mx-auto mt-[clamp(3rem,6vw,5.5rem)] w-[var(--container)]">
           <motion.div
-            initial={reduce ? false : { opacity: 0, clipPath: "inset(6% 6% 6% 6% round 16px)" }}
-            animate={{ opacity: 1, clipPath: "inset(0% 0% 0% 0% round 16px)" }}
-            transition={{ ...calm, delay: introDelay + BOARD_AT }}
-            className="aspect-[4/3] overflow-hidden rounded-[var(--radius-image)] sm:aspect-[16/10] lg:aspect-[16/9]"
+            data-hero-board
+            initial={reduce ? false : { opacity: 0 }}
+            animate={{ opacity: 1 }}
+            transition={{ duration: 0.01, delay: introDelay + BOARD_AT }}
+            className="rounded-[var(--radius-card)] bg-card p-[clamp(0.375rem,1vw,0.75rem)]"
           >
-            <MotionMedia
-              src={imageSrc}
-              alt={imageAlt}
-              loading="eager"
-              decoding="async"
-              fetchPriority="high"
-              style={{ y: imageY, scale: 1.12 }}
-              className="size-full object-cover"
-            />
+            <motion.div
+              initial={reduce ? false : { opacity: 0, clipPath: "inset(6% 6% 6% 6% round 16px)" }}
+              animate={{ opacity: 1, clipPath: "inset(0% 0% 0% 0% round 16px)" }}
+              transition={{ ...calm, delay: introDelay + BOARD_AT }}
+              className="aspect-[4/3] overflow-hidden rounded-[var(--radius-image)] sm:aspect-[16/10] lg:aspect-[16/9]"
+            >
+              <MotionMedia
+                src={imageSrc}
+                alt={imageAlt}
+                loading="eager"
+                decoding="async"
+                fetchPriority="high"
+                style={{ y: imageY, scale: 1.12 }}
+                className="size-full object-cover"
+              />
+            </motion.div>
           </motion.div>
-        </motion.div>
-        {kpis.slice(0, 3).map((kpi, i) => (
-          <KpiCard key={`${i}-${kpi.label}`} kpi={kpi} index={i} progress={progress} delay={introDelay + BOARD_AT + 0.4 + i * 0.12} />
-        ))}
-      </div>
+          {kpis.slice(0, 3).map((kpi, i) => (
+            <KpiCard key={`${i}-${kpi.label}`} kpi={kpi} index={i} progress={progress} delay={introDelay + BOARD_AT + 0.4 + i * 0.12} />
+          ))}
+        </div>
+      ) : kpis.length > 0 ? (
+        <div className="mx-auto mt-[clamp(2.5rem,5vw,4rem)] flex w-[var(--container)] flex-wrap items-center justify-center gap-[clamp(1rem,2vw,1.5rem)]">
+          {kpis.map((kpi, i) => (
+            <motion.div
+              key={`${i}-${kpi.label}`}
+              initial={reduce ? false : { opacity: 0, y: 24 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ ...spring, delay: introDelay + BOARD_AT + i * 0.1 }}
+              className="flex min-w-[14rem] flex-1 max-w-[20rem] flex-col gap-[clamp(0.375rem,0.8vw,0.625rem)] rounded-[var(--radius-card)] bg-card/85 p-[clamp(1rem,1.5vw,1.5rem)] text-card-foreground shadow-[0_1.5rem_3rem_-1.25rem_color-mix(in_srgb,var(--deep)_40%,transparent)] ring-1 ring-card/60 backdrop-blur-xl"
+            >
+              <p className="text-[length:var(--text-small)] leading-[1.3] text-muted-foreground">{kpi.label}</p>
+              <div className="flex flex-wrap items-center gap-x-[0.5rem] gap-y-[0.25rem]">
+                <p className="whitespace-nowrap font-[family-name:var(--font-heading)] text-[length:clamp(1.5rem,2.8vw,2.25rem)] leading-[1.1] tracking-[var(--heading-tracking)]">{kpi.value}</p>
+                {kpi.delta && <p className="shrink-0 rounded-full bg-accent px-[0.5rem] py-[0.0625rem] text-[length:0.75rem] leading-[1.5] text-accent-foreground">{kpi.delta}</p>}
+              </div>
+              {kpi.trend && kpi.trend.length > 1 && <Spark points={kpi.trend} />}
+            </motion.div>
+          ))}
+        </div>
+      ) : null}
     </section>
   );
 };
