@@ -112,7 +112,7 @@ export default function HomePage() {
               title: "Keep track of tips and tie it to performance",
               description: "Built in tip management system that also ties to performance reviews and surveys submitted by customers",
               note: "Achieve 95% client satisfaction rate",
-              imageSrc: "https://img.b2bpic.net/free-photo/medium-shot-man-sitting-floor-with-tablet_23-2149105776.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3N76dXimA7y7FvcDYn3K6WeVKeJ/uploaded-1796590023442-dfjwg92b.png",
               imageAlt: "Medium shot man sitting on floor with tablet"
             }
           ]}
