@@ -22,7 +22,7 @@ export default function HomePage() {
         <HeroBoardFrame
           className="bg-transparent"
           tag="Cleaning Operations Platform"
-          title="Software built to scale commercial cleaning operations"
+          title="Software built to scale cleaning operations"
           description="AllSync Cleaning helps cleaning companies automate schedules, manage supplies, and coordinate field teams from one quiet, fast platform."
           primaryButton={{
             text: "Start free trial",
