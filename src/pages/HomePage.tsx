@@ -3,7 +3,6 @@ import LaptopScroll from "@/components/showcase/LaptopScroll";
 import AboutStatementIconRow from "@/components/sections/about/AboutStatementIconRow";
 import FeaturesStackingTilesMakro from "@/components/sections/features/FeaturesStackingTilesMakro";
 import GalleryTiltCards from "@/components/sections/gallery/GalleryTiltCards";
-import TestimonialSpotlightCarousel from "@/components/sections/testimonial/TestimonialSpotlightCarousel";
 import FaqTrayAccordion from "@/components/sections/faq/FaqTrayAccordion";
 import StatementDarkPanelBoard from "@/components/sections/statement/StatementDarkPanelBoard";
 import ScrollToneBackdrop from "@/components/kit/ScrollToneBackdrop";
@@ -180,66 +179,6 @@ export default function HomePage() {
               href: "#statement-dark-panel-board-1",
               imageSrc: "https://img.b2bpic.net/free-photo/young-female-courier-with-pencil-showing-clipboard-high-quality-photo_114579-52802.jpg",
               imageAlt: "Young female courier with pencil showing clipboard. High quality photo"
-            }
-          ]}
-        />
-      </div>
-
-      <div id="customers" data-webild-section="TestimonialSpotlightCarousel" data-webild-section-id="TestimonialSpotlightCarousel-1" data-section="customers">
-        <TestimonialSpotlightCarousel
-          tag="Operator feedback"
-          title="Trusted by growing cleaning operators"
-          items={[
-            {
-              company: "Carter Cleaning",
-              quote: "AllSync Cleaning cut our office scheduling time in half during our first month.",
-              name: "Tyler Carter",
-              role: "Owner",
-              imageSrc: "https://img.b2bpic.net/free-photo/successful-senior-businessman-standing-window_1262-3120.jpg",
-              stats: [
-                {
-                  label: "Scheduling time",
-                  value: "Cut by 50%"
-                },
-                {
-                  label: "Dispatch efficiency",
-                  value: "Up 40%"
-                }
-              ]
-            },
-            {
-              company: "Apex Cleaners",
-              quote: "Simple to set up, easy for staff on site, and rock solid every single day.",
-              name: "Kevin Reid",
-              role: "Founder",
-              imageSrc: "https://img.b2bpic.net/free-photo/medium-shot-woman-with-coffee-cup_23-2149104422.jpg",
-              stats: [
-                {
-                  label: "On-time arrival",
-                  value: "95%"
-                },
-                {
-                  label: "Admin effort",
-                  value: "Down 25%"
-                }
-              ]
-            },
-            {
-              company: "Metro Crew Ops",
-              quote: "Managing seven mobile crews across the city used to take endless calls. Now it takes ten minutes.",
-              name: "Ethan Fletcher",
-              role: "Regional Field Lead",
-              imageSrc: "https://img.b2bpic.net/free-photo/modern-businessman-with-tablet_23-2147985185.jpg",
-              stats: [
-                {
-                  label: "Daily coordination",
-                  value: "10 minutes"
-                },
-                {
-                  label: "Call volume",
-                  value: "Reduced 80%"
-                }
-              ]
             }
           ]}
         />

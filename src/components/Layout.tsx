@@ -23,10 +23,6 @@ export default function Layout() {
               href: "#gallery-tilt-cards"
             },
             {
-              name: "Customers",
-              href: "#customers"
-            },
-            {
               name: "FAQ",
               href: "#faq-tray-accordion-1"
             }
@@ -57,10 +53,6 @@ export default function Layout() {
                 {
                   text: "Workflow Suite",
                   href: "#gallery-tilt-cards"
-                },
-                {
-                  text: "Client Case Studies",
-                  href: "#customers"
                 },
                 {
                   text: "Platform FAQ",
