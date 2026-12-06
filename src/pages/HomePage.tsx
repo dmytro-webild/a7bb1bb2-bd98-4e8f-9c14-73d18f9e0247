@@ -124,11 +124,11 @@ export default function HomePage() {
           tag="Platform modules"
           title="Every workflow handled in one place"
           description="Purpose-built tools designed specifically for cleaning companies."
-          linkLabel="Request demo"
+          linkLabel="Get Started"
           ariaLabel="AllSync Cleaning platform modules"
           items={[
             {
-              title: "Dispatch Engine",
+              title: "Dispatch & Scheduling",
               tag: "Routing",
               date: "2026",
               description: "Route planning and automated shift distribution.",
@@ -140,7 +140,7 @@ export default function HomePage() {
               title: "Staff Operations",
               tag: "Workforce",
               date: "2026",
-              description: "Attendance tracking, task checklists, and shift notes.",
+              description: "Attendance tracking, task checklists, photos and shift notes.",
               href: "#statement-dark-panel-board-1",
               imageSrc: "https://img.b2bpic.net/free-photo/close-up-businessman-writing-note-using-digital-tablet-office-desk_23-2148052594.jpg",
               imageAlt: "Close-up of businessman writing note using digital tablet on office desk"
