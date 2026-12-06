@@ -29,7 +29,7 @@ export default function Layout() {
           ]}
           cta={{
             text: "Start free trial ",
-            href: "#laptop-demo"
+            href: "https://app.allsynccrm.com/allsync-cleaning"
           }}
           introDelay={1.2}
         />
