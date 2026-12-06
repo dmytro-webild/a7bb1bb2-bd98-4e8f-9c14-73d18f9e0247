@@ -169,7 +169,7 @@ export default function HomePage() {
               date: "2026",
               description: "Direct communication between dispatch and site staff.",
               href: "#statement-dark-panel-board-1",
-              imageSrc: "https://img.b2bpic.net/free-photo/business-people-using-monitor-financial-presentation-conference-with-coworkers-men-sharing-data-analysis-marketing-strategy-with-group-colleagues-briefing-meeting_482257-37130.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3N76dXimA7y7FvcDYn3K6WeVKeJ/tmp/team-chat-on-mobile-phone-1796593079180-f8db6e22.jpg",
               imageAlt: "Business people using monitor to do financial presentation at conference with coworkers. Men sharing data analysis and marketing strategy with group of colleagues at briefing meeting."
             },
             {
