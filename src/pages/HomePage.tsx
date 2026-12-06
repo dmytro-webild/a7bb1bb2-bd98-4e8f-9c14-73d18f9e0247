@@ -32,7 +32,7 @@ export default function HomePage() {
             text: "Explore platform",
             href: "#laptop-demo"
           }}
-          imageSrc="https://img.b2bpic.net/free-photo/close-up-accounting-sales-statistics-computer-display_482257-122982.jpg"
+          imageSrc="https://img.b2bpic.net/free-photo/close-up-accounting-sales-statistics-computer-display_482257-122982.jpg?_wi=1"
           imageAlt="accounting sales statistics on computer display"
           kpis={[
             { label: "Scheduling efficiency", value: "+50%", delta: "Faster" },
@@ -53,7 +53,7 @@ export default function HomePage() {
             text: "Start free trial",
             href: "#statement-dark-panel-board-1"
           }}
-          imageSrc="https://img.b2bpic.net/free-photo/close-up-accounting-sales-statistics-computer-display_482257-122982.jpg"
+          imageSrc="https://img.b2bpic.net/free-photo/close-up-accounting-sales-statistics-computer-display_482257-122982.jpg?_wi=2"
           imageAlt="accounting sales statistics on computer display"
           introDelay={0.2}
         />
