@@ -29,7 +29,7 @@ export default function Layout() {
           ]}
           cta={{
             text: "Start free trial ",
-            href: "#statement-dark-panel-board-1"
+            href: "#laptop-demo"
           }}
           introDelay={1.2}
         />
@@ -72,8 +72,8 @@ export default function Layout() {
                   href: "#home"
                 },
                 {
-                  text: "Book a Demo",
-                  href: "#statement-dark-panel-board-1"
+                  text: "Platform Demo",
+                  href: "#laptop-demo"
                 }
               ]
             },
